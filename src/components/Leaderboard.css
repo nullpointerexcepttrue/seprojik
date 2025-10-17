@@ -1,0 +1,57 @@
+.leaderboard {
+  position: fixed;
+  top: 90px;
+  right: 20px;
+  width: 300px;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(160, 180, 230, 0.25);
+  border: 1px solid rgba(180, 200, 255, 0.3);
+  color: #1e2a4a;
+  font-family: "Poppins", "Segoe UI", Roboto, sans-serif;
+  padding: 20px;
+  overflow-y: auto;
+  max-height: 70vh;
+  transition: all 0.3s ease;
+}
+
+.leaderboard-title {
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #2a3a67;
+  margin-bottom: 12px;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.6);
+}
+
+.leaderboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.leaderboard-table th {
+  text-align: left;
+  padding-bottom: 6px;
+  color: #2a3a67;
+  border-bottom: 1px solid rgba(137, 194, 217, 0.4);
+  font-weight: 600;
+}
+
+.leaderboard-table td {
+  padding: 6px 0;
+  color: #1e2a4a;
+}
+
+.leaderboard-empty {
+  text-align: center;
+  padding: 8px;
+  color: #4b5563;
+}
+
+.highlight-row {
+  background: rgba(182, 212, 255, 0.3);
+  border-radius: 6px;
+  font-weight: 600;
+}
